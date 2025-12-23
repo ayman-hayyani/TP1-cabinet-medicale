@@ -22,16 +22,16 @@ public class CabinetMedicalTp1Application {
     CommandLineRunner start(IHospitalService hospitalService) {
         return args -> {
             // --- 1. Création des Patients ---
-            Stream.of("Mohamed Lahoua", "Hassan", "Najat").forEach(name -> {
+            Stream.of("Ayman Hayyani", "Mosaab", "Farah").forEach(name -> {
                 Patient p = new Patient();
                 p.setNom(name);
-                p.setDateNaissance(LocalDate.of(1990, 1, 1));
+                p.setDateNaissance(LocalDate.of(2000, 1, 1));
                 p.setGenre(Math.random() > 0.5 ? "M" : "F");
                 hospitalService.savePatient(p);
             });
 
             // --- 2. Création des Médecins ---
-            Stream.of("Dr. Alami", "Dr. Bennani").forEach(name -> {
+            Stream.of("Dr. Azzouz", "Dr. Janane").forEach(name -> {
                 Medecin m = new Medecin();
                 m.setNom(name);
                 m.setEmail(name.replaceAll(" ", "") + "@gmail.com");
