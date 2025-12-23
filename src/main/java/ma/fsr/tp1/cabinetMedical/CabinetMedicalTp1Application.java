@@ -56,4 +56,5 @@ public class CabinetMedicalTp1Application {
             System.out.println("✅ Données initialisées : Patient, Médecin et 1 Rendez-vous créé.");
         };
     }
+
 }
